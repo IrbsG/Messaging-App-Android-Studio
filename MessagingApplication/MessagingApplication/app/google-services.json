@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75281552601",
+    "project_id": "messaging-application-fd88b",
+    "storage_bucket": "messaging-application-fd88b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75281552601:android:f2710a42cb5ea9837cdac8",
+        "android_client_info": {
+          "package_name": "com.example.messagingapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByIMqeV_rzIPY0dBQix0DqUwp_xy6vWzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
